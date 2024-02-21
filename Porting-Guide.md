@@ -122,7 +122,7 @@
 
 
 
-4. 可能的bug
+## 3. 可能的bug
 
 移植中存在的可能异常逻辑代码, 通过编号NO.100x搜索查看,存在Bug隐患
 
@@ -136,7 +136,7 @@ putc 返回值-1, 会等完成, 然后continue:
 
 serial->ops->control(serial, RT_DEVICE_CTRL_CONFIG, (void *)..)  在串口设备代码中RT_DEVICE_CTRL_CONFIG既搭配 传输标志使用, 又搭配config参数使用, 导致移植层存在歧义. 目前处理方法将通过RT_DEVICE_CTRL_CONFIG 配置能力标记的代码, 修改为通过 RT_DEVICE_CTRL_SET_INT 完成.  注意观察是否有没有考虑周全的bug
 
-5. 默认配置
+## 4. 默认配置
 
 可以通过头文件drv_porting_uart.h修改 UART 的参数配置, 目前 默认将 "uart0" 配置为系统 console使用, 主要进行日志打印, 将 "uart1" 配置为通信测试串口
 
