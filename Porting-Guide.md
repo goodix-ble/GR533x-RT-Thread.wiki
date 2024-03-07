@@ -1,10 +1,8 @@
 # GR533x移植RT-Thread 说明
 
-[TOC]
-
 ## 1. 基础信息
 
- 1.   GR533x SDK 基础版本 : GR533x_v1.0.0_fcba7bb5
+1.   GR533x SDK 基础版本 : GR533x_v1.0.5_patch_1
 2.   RT-Thread 基础版本   : v4.0.4
 3.   移植状态:
 - GR533x 适配 RT-Thread OS, 支持休眠和蓝牙广播 
